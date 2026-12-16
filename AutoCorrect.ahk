@@ -51,7 +51,7 @@ LoadEntryFile(f) {
         parts := StrSplit(line, "`t", , 2)
         if parts.Length < 2 || parts[1] = ""
             continue
-        try Hotstring(":T:" parts[1], StrReplace(parts[2], "``n", "`n"))
+        try Hotstring(":R:" parts[1], StrReplace(parts[2], "``n", "`n"))
     }
     HotIf
 }
@@ -212,7 +212,7 @@ AddCorrection(*) {
 
     try {
         HotIf '!WinActive("ahk_group NoAutocorrect")'
-        Hotstring(":T:" typo, fix)
+        Hotstring(":R:" typo, fix)
         HotIf
     } catch as err {
         HotIf
