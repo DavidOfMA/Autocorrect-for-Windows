@@ -1,0 +1,56 @@
+This project contains two kinds of material under two licenses.
+
+1. THE CORRECTION LIST
+
+The list of misspellings and corrections in AutoCorrect.ahk (the section
+headed "MAIN CORRECTION LIST" and everything below it) is derived from:
+
+  - AutoCorrect.ahk by Jim Biancolo (2006-2007), distributed by the
+    AutoHotkey project; and
+  - Wikipedia: Lists of common misspellings, by Wikipedia contributors,
+    https://en.wikipedia.org/wiki/Wikipedia:Lists_of_common_misspellings
+    (page history lists the individual contributors).
+
+The original AutoCorrect.ahk also credits the Microsoft Office AutoCorrect
+list, a script by jaco0646 on the AutoHotkey forum, the OpenOffice
+AutoCorrect list, a TextTrust press release, and user suggestions.
+
+Changes made in this project: converted to AutoHotkey v2 syntax, duplicate
+entries removed, and the original script's code (Win+H tool, -ign rule,
+capital-letter fix and settings) not included.
+
+The correction list is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+2. EVERYTHING ELSE
+
+All other code in this project (program exclusions, the loader for Word and
+user correction files, the add-a-correction shortcut, the shortcut settings
+and tray menu, and the Word export macro in README.md) is licensed under the
+MIT License:
+
+MIT License
+
+Copyright (c) 2026 DavidOfMA
+
+Written with Claude, an AI model made by Anthropic.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
