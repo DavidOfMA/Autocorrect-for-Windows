@@ -13,7 +13,7 @@
 ; "Suspend Hotkeys". Choose it again to turn autocorrect back on.
 ;
 ; License: code MIT; correction list CC BY-SA 4.0 (derived from Wikipedia).
-; Full terms and acknowledgements: see LICENSE.txt and README.md in the GitHub repository.
+; Full terms and acknowledgements: https://github.com/DavidOfMA/Autocorrect-for-Windows
 ;==============================================================================
 
 ;------------------------------------------------------------------------------

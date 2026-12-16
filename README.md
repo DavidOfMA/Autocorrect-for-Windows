@@ -71,12 +71,15 @@ Edit the script, find the line for that correction, and put a `;` at the start o
 
 This Word macro saves your AutoCorrect entries to `WordAutoCorrect.txt` in your Documents folder. The script loads that file every time it starts.
 
-1. In Word, press **Alt+F11**.
-2. In the left pane, click **Normal**, then choose **Insert > Module**.
-3. Paste the macro below, click inside it and press **F5**.
-4. Right-click the tray icon and choose **Reload Script**.
+1. Download `ExportAutoCorrectForAHK.bas` from this repository.
+2. In Word, press **Alt+F11** to open the VBA editor.
+3. In the left pane, click **Normal**, then choose **File > Import File** and select the downloaded file.
+4. Double-click the new module (under **Normal > Modules**), click inside the macro and press **F5**.
+5. Right-click the tray icon and choose **Reload Script**.
 
-Run the macro again whenever you add entries in Word.
+Run the macro again whenever you add entries in Word: press **Alt+F11**, open the module and press **F5**.
+
+If you'd rather not download the file: in step 3, choose **Insert > Module** instead of **File > Import File**, paste the macro below into the window that opens, and continue with step 4.
 
 ```vba
 Sub ExportAutoCorrectForAHK()
